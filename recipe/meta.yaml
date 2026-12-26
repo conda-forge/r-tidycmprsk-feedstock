@@ -3,7 +3,7 @@
 
 package:
   name: r-tidycmprsk
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 36f0470177b380a391169d2ef836a7cbac30a624f336360c4b17f3ce65d4616e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
